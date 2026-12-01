@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Fri Nov 27, 2026, 8:30 AM ET",
+  "asOf": "Tue Dec 1, 2026, 8:10 AM ET",
   "needsDecision": [
     {
       "title": "Host menu cards still list a syrup's parts",
@@ -23,13 +23,8 @@
   ],
   "inProgress": [
     {
-      "title": "Tester upload to TestFlight and Play",
-      "meta": "Greg approved this morning for testers only. The Builder is uploading now; the stores have not confirmed it yet. This build has the drink-amount fixes and the syrup photo fix. No public release.",
-      "status": "Uploading"
-    },
-    {
       "title": "Android catch-up to iPhone",
-      "meta": "Greg wants Android to match iPhone. A tester upload is in progress now with the drink-amount fixes and the syrup heading fix for recipes you type or paste (Android has no photo-scan path). Style-line fixes and a few other iPhone changes still need to be copied over.",
+      "meta": "Greg wants Android to match iPhone. The Android tester build is uploaded. Remaining iPhone changes still need to be copied over.",
       "status": "In progress"
     },
     {
@@ -39,6 +34,11 @@
     }
   ],
   "onHold": [
+    {
+      "title": "Share from social apps into Libations",
+      "meta": "Parked at Greg's request.",
+      "status": "On hold"
+    },
     {
       "title": "Single AI reader",
       "meta": "Approved, but parked until the syrup feature ships. The spend cap is part of this.",
@@ -89,6 +89,20 @@
   ],
   "doneThisWeek": [
     {
+      "lead": "Nov 30",
+      "title": "Build 9 is uploaded for testers on iPhone and Android",
+      "meta": "iPhone TestFlight 3.0.1 (9) is processed and ready. Android internal testing 2.4.8 (15) is uploaded. Testers only: no public release and no store review submitted.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Nov 29",
+      "title": "Greg accepted build 9 as is",
+      "meta": "The dish and link misses are known issues; the single AI reader is meant to fix them later.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
       "lead": "Nov 26",
       "title": "Drink-amount fix passed review on both apps",
       "meta": "Blood and Sand is equal parts. Cherry liqueur is back to 1/2 oz. A Luxardo cherry is a garnish again. This is in the build being uploaded for testers.",
@@ -121,27 +135,6 @@
       "title": "Scotch or Whisky label follows the user's own categories",
       "meta": "Greg decided this; iPhone and Android should match.",
       "status": "Decided",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 22",
-      "title": "Bee's Knees main listing now uses honey syrup",
-      "meta": "Confirmed live: 2 oz gin, 0.75 oz fresh lemon juice, 0.75 oz honey syrup.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 22",
-      "title": "Rachael's syrup feature and the host menu maker are in iPhone TestFlight for testers",
-      "meta": "The syrup shows as one line; its parts stay out of the drink list; the syrup recipe sits under Instructions. Rachael said it looks great. Testers only: no public release, and not on Android yet.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 22",
-      "title": "Guests at Eight video ad emailed to Sas",
-      "meta": "Latest cut. Not posted or run anywhere.",
-      "status": "Done",
       "tone": "success"
     }
   ],
