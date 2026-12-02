@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Tue Dec 1, 2026, 8:10 AM ET",
+  "asOf": "Wed Dec 2, 2026, 8:10 AM ET",
   "needsDecision": [
     {
       "title": "Host menu cards still list a syrup's parts",
@@ -42,6 +42,11 @@
     {
       "title": "Single AI reader",
       "meta": "Approved, but parked until the syrup feature ships. The spend cap is part of this.",
+      "status": "On hold"
+    },
+    {
+      "title": "Three share-popup fixes for the next version",
+      "meta": "Found when Greg tested sharing a bar menu page. The popup should offer Rate & Save and Add to Wish List, all-caps drink names should become Title Case, and a messy recipe should split into proper ingredients and method. Logged only; work starts with the single AI reader.",
       "status": "On hold"
     },
     {
@@ -128,13 +133,6 @@
       "title": "Greg chose to ship the beer style fix as-is",
       "meta": "Six small edit-screen edge cases move to the next build.",
       "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 24",
-      "title": "Scotch or Whisky label follows the user's own categories",
-      "meta": "Greg decided this; iPhone and Android should match.",
-      "status": "Decided",
       "tone": "success"
     }
   ],
