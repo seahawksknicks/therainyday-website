@@ -1,6 +1,81 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Wed Dec 2, 2026, 8:10 AM ET",
+  "asOf": "Wed Dec 2, 2026, 1:55 PM MT",
+  "waitingOnYou": {
+    "greg": [
+      {
+        "title": "Host menu cards still list a syrup's parts",
+        "meta": "You said the card should show only the syrup's name. A fix has not been approved yet.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "A metric copy of a syrup with different amounts only partly comes off",
+        "meta": "Not decided.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "Fix already-saved drinks that still use the old syrup layout",
+        "meta": "New scans will be right. Changing drinks already saved would be a live data change and needs your OK.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "Submit Libations 3.0.1 build 9 to Apple for review",
+        "meta": "Testers already have this build. Store review has not been submitted.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "Merge the Pour Decisions save-sheet fix",
+        "meta": "No signing or upload.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "Choose what to do with the draft Builder and Reviewer baseline rules",
+        "meta": "Send them as working rules, tweak first, or not now.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "Choose how to handle the Bon Appétit import miss",
+        "meta": "Release build 9 as is and fix it later, or make a small guard-only build first.",
+        "status": "Waiting",
+        "tone": "warning"
+      }
+    ],
+    "rachael": [],
+    "rachaelEmpty": "Nothing waiting on Rachael"
+  },
+  "weeklyNumbers": {
+    "asOf": "Wed Dec 2, 2026, 1:55 PM MT",
+    "period": "Nov 25–Dec 2, 2026 (last 7 days)",
+    "app": "Libations",
+    "metrics": [
+      {
+        "label": "New downloads",
+        "value": "Not available yet",
+        "note": "Need the App Store vendor number to pull sales reports, and Play install reports. Current store access does not include those."
+      },
+      {
+        "label": "People who came back in their first week",
+        "value": "Not available yet",
+        "note": "The App Store keys cannot read analytics reports, and Play does not expose this with current access."
+      },
+      {
+        "label": "Free to paid, last 7 days",
+        "value": "0",
+        "note": "From the Libations database: no new paid plans were recorded. Store reports were not available to confirm."
+      },
+      {
+        "label": "Total paying subscribers",
+        "value": "4",
+        "note": "From the Libations database: four people with an active paid annual plan. Gift memberships are not counted. Store reports were not available to confirm."
+      }
+    ]
+  },
   "needsDecision": [
     {
       "title": "Host menu cards still list a syrup's parts",
