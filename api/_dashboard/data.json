@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Wed Dec 2, 2026, 1:55 PM MT",
+  "asOf": "Thu Dec 3, 2026, 8:10 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -44,13 +44,19 @@
         "meta": "Release build 9 as is and fix it later, or make a small guard-only build first.",
         "status": "Waiting",
         "tone": "warning"
+      },
+      {
+        "title": "Let the Pour Decisions Builder set up the Apple side",
+        "meta": "Greg approved the first test build. It needs an Apple app ID, a distribution profile and a store app record, which only Greg can approve.",
+        "status": "Waiting",
+        "tone": "warning"
       }
     ],
     "rachael": [],
     "rachaelEmpty": "Nothing waiting on Rachael"
   },
   "weeklyNumbers": {
-    "asOf": "Wed Dec 2, 2026, 1:55 PM MT",
+    "asOf": "Thu Dec 3, 2026, 8:10 AM ET",
     "period": "Nov 25–Dec 2, 2026 (last 7 days)",
     "app": "Libations",
     "metrics": [
@@ -106,6 +112,11 @@
       "title": "Six small edit-screen edge cases (iPhone)",
       "meta": "Greg chose to ship now and fix these in the next build.",
       "status": "Next build"
+    },
+    {
+      "title": "First Pour Decisions test build (iPhone)",
+      "meta": "Greg approved a first build for internal testers. Tests pass; nothing is uploaded yet. It is waiting on the Apple setup above.",
+      "status": "In progress"
     }
   ],
   "onHold": [
