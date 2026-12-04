@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Thu Dec 3, 2026, 8:10 AM ET",
+  "asOf": "Fri Dec 4, 2026, 8:07 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -47,7 +47,7 @@
       },
       {
         "title": "Let the Pour Decisions Builder set up the Apple side",
-        "meta": "Greg approved the first test build. It needs an Apple app ID, a distribution profile and a store app record, which only Greg can approve.",
+        "meta": "Greg approved the first test build. It needs an Apple app ID, a distribution profile and a store app record, which only Greg can approve. Greg plans to provide the Apple items on Saturday, Dec 5.",
         "status": "Waiting",
         "tone": "warning"
       }
@@ -56,7 +56,7 @@
     "rachaelEmpty": "Nothing waiting on Rachael"
   },
   "weeklyNumbers": {
-    "asOf": "Thu Dec 3, 2026, 8:10 AM ET",
+    "asOf": "Fri Dec 4, 2026, 8:07 AM ET",
     "period": "Nov 25–Dec 2, 2026 (last 7 days)",
     "app": "Libations",
     "metrics": [
@@ -190,34 +190,6 @@
       "lead": "Nov 29",
       "title": "Greg accepted build 9 as is",
       "meta": "The dish and link misses are known issues; the single AI reader is meant to fix them later.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 26",
-      "title": "Drink-amount fix passed review on both apps",
-      "meta": "Blood and Sand is equal parts. Cherry liqueur is back to 1/2 oz. A Luxardo cherry is a garnish again. This is in the build being uploaded for testers.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 26",
-      "title": "Photo-upload syrup fix passed review",
-      "meta": "Scanned recipes now split a syrup into Rachael's format, and section headings no longer get 0.5 oz. This is in the build being uploaded for testers. Android has no photo-scan path; typed or pasted recipes get the heading fix.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 25",
-      "title": "iPhone TestFlight build 6 is uploaded for testers",
-      "meta": "Version 3.0.1 (6). Includes the host menu changes and the beer style fix (a beer's style always shows in the list). Testers only: no public release.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Nov 25",
-      "title": "Greg chose to ship the beer style fix as-is",
-      "meta": "Six small edit-screen edge cases move to the next build.",
       "status": "Done",
       "tone": "success"
     }
