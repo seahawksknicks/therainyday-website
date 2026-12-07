@@ -1,8 +1,20 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Fri Dec 4, 2026, 8:07 AM ET",
+  "asOf": "Mon Dec 7, 2026, 8:30 AM ET",
   "waitingOnYou": {
     "greg": [
+      {
+        "title": "Approve three small database fixes for 3.0.2",
+        "meta": "Saving a mocktail, saving a new beer, wine or spirit, and sharing a whisky with a subtype. The fixes are ready; they wait on Greg's typed OK.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
+      {
+        "title": "OK one test run on the White Rabbit drink",
+        "meta": "Costs well under a penny. Waiting on Greg's typed OK.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
       {
         "title": "Host menu cards still list a syrup's parts",
         "meta": "You said the card should show only the syrup's name. A fix has not been approved yet.",
@@ -22,12 +34,6 @@
         "tone": "warning"
       },
       {
-        "title": "Submit Libations 3.0.1 build 9 to Apple for review",
-        "meta": "Testers already have this build. Store review has not been submitted.",
-        "status": "Waiting",
-        "tone": "warning"
-      },
-      {
         "title": "Merge the Pour Decisions save-sheet fix",
         "meta": "No signing or upload.",
         "status": "Waiting",
@@ -40,14 +46,8 @@
         "tone": "warning"
       },
       {
-        "title": "Choose how to handle the Bon Appétit import miss",
-        "meta": "Release build 9 as is and fix it later, or make a small guard-only build first.",
-        "status": "Waiting",
-        "tone": "warning"
-      },
-      {
         "title": "Let the Pour Decisions Builder set up the Apple side",
-        "meta": "Greg approved the first test build. It needs an Apple app ID, a distribution profile and a store app record, which only Greg can approve. Greg plans to provide the Apple items on Saturday, Dec 5.",
+        "meta": "Greg approved the first test build. It needs an Apple app ID, a distribution profile and a store app record, which only Greg can approve. Not updated since Dec 4.",
         "status": "Waiting",
         "tone": "warning"
       }
@@ -84,8 +84,20 @@
   },
   "needsDecision": [
     {
+      "title": "Approve three small database fixes for 3.0.2",
+      "meta": "Saving a mocktail, saving a new beer, wine or spirit, and sharing a whisky with a subtype. The fixes are ready; they wait on Greg's typed OK.",
+      "status": "Waiting",
+      "tone": "warning"
+    },
+    {
+      "title": "OK one test run on the White Rabbit drink",
+      "meta": "Costs well under a penny. Waiting on Greg's typed OK.",
+      "status": "Waiting",
+      "tone": "warning"
+    },
+    {
       "title": "Host menu cards still list a syrup's parts",
-      "meta": "Greg said the card should show only the syrup's name, for example honey syrup. A fix has not been approved yet.",
+      "meta": "You said the card should show only the syrup's name. A fix has not been approved yet.",
       "status": "Waiting",
       "tone": "warning"
     },
@@ -97,15 +109,30 @@
     },
     {
       "title": "Fix already-saved drinks that still use the old syrup layout",
-      "meta": "New scans will be right. Changing drinks already saved would be a live data change, which needs Greg's OK.",
+      "meta": "New scans will be right. Changing drinks already saved would be a live data change and needs your OK.",
       "status": "Waiting",
       "tone": "warning"
     }
   ],
   "inProgress": [
     {
+      "title": "Libations 3.0.2: one expert AI for every drink",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Early work is running behind switches that are off. A 20-drink menu test often fills only 18 or 19 drinks, and the Builder is finding why.",
+      "status": "In progress"
+    },
+    {
+      "title": "Fix the places the AI is not given what the app already knows",
+      "meta": "Eight gaps found in tasting notes and details, such as shared drinks and menu text. The Builder is fixing them together. Switched off until it passes review.",
+      "status": "In progress"
+    },
+    {
+      "title": "Share popup fixes for 3.0.2 (iPhone)",
+      "meta": "Passed review on every iPhone 3.0.2 branch. Not released. The version Apple is reviewing is untouched.",
+      "status": "In progress"
+    },
+    {
       "title": "Android catch-up to iPhone",
-      "meta": "Greg wants Android to match iPhone. The Android tester build is uploaded. Remaining iPhone changes still need to be copied over.",
+      "meta": "Greg approved Android matching iPhone for 3.0.2 on Dec 6. Android parity work passed its latest review.",
       "status": "In progress"
     },
     {
@@ -115,7 +142,7 @@
     },
     {
       "title": "First Pour Decisions test build (iPhone)",
-      "meta": "Greg approved a first build for internal testers. Tests pass; nothing is uploaded yet. It is waiting on the Apple setup above.",
+      "meta": "Greg approved a first build for internal testers. Nothing is uploaded yet. It is waiting on the Apple setup above.",
       "status": "In progress"
     }
   ],
@@ -123,16 +150,6 @@
     {
       "title": "Share from social apps into Libations",
       "meta": "Parked at Greg's request.",
-      "status": "On hold"
-    },
-    {
-      "title": "Single AI reader",
-      "meta": "Approved, but parked until the syrup feature ships. The spend cap is part of this.",
-      "status": "On hold"
-    },
-    {
-      "title": "Three share-popup fixes for the next version",
-      "meta": "Found when Greg tested sharing a bar menu page. The popup should offer Rate & Save and Add to Wish List, all-caps drink names should become Title Case, and a messy recipe should split into proper ingredients and method. Logged only; work starts with the single AI reader.",
       "status": "On hold"
     },
     {
@@ -180,16 +197,23 @@
   ],
   "doneThisWeek": [
     {
-      "lead": "Nov 30",
-      "title": "Build 9 is uploaded for testers on iPhone and Android",
-      "meta": "iPhone TestFlight 3.0.1 (9) is processed and ready. Android internal testing 2.4.8 (15) is uploaded. Testers only: no public release and no store review submitted.",
+      "lead": "Dec 7",
+      "title": "Share popup fixes passed review on iPhone",
+      "meta": "For 3.0.2 only; nothing released.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "lead": "Nov 29",
-      "title": "Greg accepted build 9 as is",
-      "meta": "The dish and link misses are known issues; the single AI reader is meant to fix them later.",
+      "lead": "Dec 6",
+      "title": "Libations 3.0.1 build 9 submitted to Apple and released on Google Play",
+      "meta": "Apple will release it automatically once approved. Known misses on a few web pages go into 3.0.2.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 6",
+      "title": "Greg set the 3.0.2 plan",
+      "meta": "Speed targets, a $20 testing cap, one Wine category with subcategories, and Android matching iPhone.",
       "status": "Done",
       "tone": "success"
     }
