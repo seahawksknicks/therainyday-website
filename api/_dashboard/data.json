@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Mon Dec 7, 2026, 8:30 AM ET",
+  "asOf": "Tue Dec 8, 2026, 8:10 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -117,17 +117,17 @@
   "inProgress": [
     {
       "title": "Libations 3.0.2: one expert AI for every drink",
-      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Early work is running behind switches that are off. A 20-drink menu test often fills only 18 or 19 drinks, and the Builder is finding why.",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Early work is running behind switches that are off. The Builder found a bug where cancelling a menu fill could start an extra drink, and is fixing it on both phones.",
       "status": "In progress"
     },
     {
       "title": "Fix the places the AI is not given what the app already knows",
-      "meta": "Eight gaps found in tasting notes and details, such as shared drinks and menu text. The Builder is fixing them together. Switched off until it passes review.",
+      "meta": "The first tasting-notes fix was sent back by review on Dec 7. Greg then set the rule that a cocktail is never left with only a name: the app fills and saves the full recipe first, then writes the notes from that saved recipe. The Builder is making that fix next. Switched off until it passes review.",
       "status": "In progress"
     },
     {
       "title": "Share popup fixes for 3.0.2 (iPhone)",
-      "meta": "Passed review on every iPhone 3.0.2 branch. Not released. The version Apple is reviewing is untouched.",
+      "meta": "Passed review on every iPhone 3.0.2 branch. Not released. The live 3.0.1 version is untouched.",
       "status": "In progress"
     },
     {
@@ -204,9 +204,16 @@
       "tone": "success"
     },
     {
-      "lead": "Dec 6",
-      "title": "Libations 3.0.1 build 9 submitted to Apple and released on Google Play",
-      "meta": "Apple will release it automatically once approved. Known misses on a few web pages go into 3.0.2.",
+      "lead": "Dec 7",
+      "title": "Libations 3.0.1 went live on the iPhone App Store",
+      "meta": "Live since 1:15 AM ET on Dec 7. Android 2.4.8 has been live on Google Play since Dec 6. Known misses on a few web pages go into 3.0.2.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 7",
+      "title": "Greg set the rule that a cocktail is never saved with only a name",
+      "meta": "On a name-only add, the app fills and saves the full recipe first, then writes tasting notes from that saved recipe.",
       "status": "Done",
       "tone": "success"
     },
