@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Tue Dec 8, 2026, 8:10 AM ET",
+  "asOf": "Thu Dec 10, 2026, 8:15 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -117,13 +117,20 @@
   "inProgress": [
     {
       "title": "Libations 3.0.2: one expert AI for every drink",
-      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Early work is running behind switches that are off. The Builder found a bug where cancelling a menu fill could start an extra drink, and is fixing it on both phones.",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review on Dec 9 passed the faster recipe-filling work with no blocking problems, and the Builder finished the small follow-ups. Everything still runs behind switches that are off. The live app is untouched.",
       "status": "In progress"
     },
     {
       "title": "Fix the places the AI is not given what the app already knows",
-      "meta": "The first tasting-notes fix was sent back by review on Dec 7. Greg then set the rule that a cocktail is never left with only a name: the app fills and saves the full recipe first, then writes the notes from that saved recipe. The Builder is making that fix next. Switched off until it passes review.",
-      "status": "In progress"
+      "meta": "Greg's rule stands: a cocktail is never left with only a name. The Builder has now handed in the last planned fix round, which also covers adding drinks in bulk, sharing and saving from Recommend, and it is waiting for review. Switched off until it passes review.",
+      "status": "Waiting for review",
+      "tone": "warning"
+    },
+    {
+      "title": "Recipe step lines are read as steps",
+      "meta": "Lines like \"Shake with ice\" are now treated as method steps, with or without a period. The second round was handed in this morning and waits for review.",
+      "status": "Waiting for review",
+      "tone": "warning"
     },
     {
       "title": "Share popup fixes for 3.0.2 (iPhone)",
@@ -196,6 +203,27 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "lead": "Dec 10",
+      "title": "An Add Drink test failure was a test problem, not an app problem",
+      "meta": "The Builder found the test screen was set up wrongly, fixed it, and all 10 Add Drink screen tests now pass. The app itself did not change.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 9",
+      "title": "Review passed the faster recipe-filling work",
+      "meta": "No blocking problems. Still switched off and not released.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 8",
+      "title": "Greg approved the wait screen for adding a drink by name",
+      "meta": "It shows \"Filling recipe…\" for up to 20 seconds. If the fill fails, nothing is saved and the user sees \"Couldn't fill this recipe. Try again.\" with their form kept.",
+      "status": "Done",
+      "tone": "success"
+    },
     {
       "lead": "Dec 7",
       "title": "Share popup fixes passed review on iPhone",
