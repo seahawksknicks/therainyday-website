@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Thu Dec 10, 2026, 8:15 AM ET",
+  "asOf": "Fri Dec 11, 2026, 8:20 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -117,7 +117,7 @@
   "inProgress": [
     {
       "title": "Libations 3.0.2: one expert AI for every drink",
-      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review on Dec 9 passed the faster recipe-filling work with no blocking problems, and the Builder finished the small follow-ups. Everything still runs behind switches that are off. The live app is untouched.",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review passed the faster recipe-filling work on Dec 9, and the \"never say estimated\" work on Dec 10. Everything still runs behind switches that are off. The live app is untouched.",
       "status": "In progress"
     },
     {
@@ -127,10 +127,15 @@
       "tone": "warning"
     },
     {
-      "title": "Recipe step lines are read as steps",
-      "meta": "Lines like \"Shake with ice\" are now treated as method steps, with or without a period. The second round was handed in this morning and waits for review.",
-      "status": "Waiting for review",
+      "title": "No emojis in drink card text (both phones)",
+      "meta": "Greg set this rule on Dec 10. It is built on both phones, switched off. Review found one real gap: a drink name that is only an emoji could save blank. The fixes are lined up and wait for usage to drop. Not released.",
+      "status": "Fixes queued",
       "tone": "warning"
+    },
+    {
+      "title": "AI-written recipe steps when a drink is saved",
+      "meta": "Greg approved the plan on Dec 10. This replaces the planned fourth round on recipe step lines. The build is paused until weekly usage is back under the limit, which is what Greg chose. A paid test run will need his typed OK later.",
+      "status": "Paused"
     },
     {
       "title": "Share popup fixes for 3.0.2 (iPhone)",
@@ -203,6 +208,34 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "lead": "Dec 10",
+      "title": "Greg approved the plan for AI-written recipe steps",
+      "meta": "Nothing is released. Building waits for usage to drop.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 10",
+      "title": "Greg set the rule: no emojis at all in drink card text",
+      "meta": "Includes combined emoji. Tabs and line breaks are still cleaned out quietly, on both phones.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 10",
+      "title": "Review passed the \"never say estimated\" work on both phones",
+      "meta": "Still switched off and not released.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 10",
+      "title": "Review passed the small edit-screen cleanups",
+      "meta": "No app behavior changed; not released.",
+      "status": "Done",
+      "tone": "success"
+    },
     {
       "lead": "Dec 10",
       "title": "An Add Drink test failure was a test problem, not an app problem",
