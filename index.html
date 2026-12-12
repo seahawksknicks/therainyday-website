@@ -251,6 +251,15 @@
       background: radial-gradient(circle at 50% 55%, rgba(105,160,220,0.14), transparent 65%);
     }
 
+    /* Pour Decisions — charcoal background with amber glow */
+    .app-visual--pour {
+      background: linear-gradient(135deg, #1a1b20 0%, #111216 55%, #1d1a15 100%);
+    }
+
+    .app-visual--pour::before {
+      background: radial-gradient(circle at 50% 55%, rgba(200,145,58,0.16), transparent 65%);
+    }
+
     .app-badge--soon {
       color: var(--gold);
       border-color: rgba(232,196,112,0.4);
@@ -679,6 +688,32 @@
           <div class="app-links">
             <a href="https://apps.apple.com/us/app/level-up-athlete/id6768834413" class="btn btn-primary btn-store">Download on the App Store</a>
             <a href="mailto:contact@therainyday.co?subject=Level Up Feedback" class="btn btn-ghost">Send Feedback</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-visual app-visual--pour">
+          <div class="app-icon-wrap">
+            <img src="pour-decisions-icon.png"
+                 alt="Pour Decisions app icon"
+                 style="width:120px; height:120px; border-radius:26px; display:block; margin:0 auto 1rem; box-shadow:0 12px 40px rgba(0,0,0,0.5); border: 1px solid rgba(200,145,58,0.35); outline: 1px solid rgba(255,255,255,0.06);" />
+            <span class="app-badge app-badge--soon">Coming Soon</span>
+          </div>
+        </div>
+        <div class="app-info">
+          <p class="app-category">Food &amp; Drink</p>
+          <h3 class="app-name">Pour Decisions</h3>
+          <p class="app-tagline">Your Liquid Atlas.</p>
+          <p class="app-desc">A free map app for the drink places you love. Pin the breweries, distilleries, vineyards, bars, and restaurants you've been to, save the ones you want to go, and log your visits &mdash; so every great pour has a place on your map.</p>
+          <ul class="app-features">
+            <li>Your places on a map, color-coded as Been there or Want to go</li>
+            <li>Breweries, distilleries, vineyards, bars &amp; restaurants</li>
+            <li>Log visits to the places you've been</li>
+            <li>Free</li>
+          </ul>
+          <div class="app-links">
+            <span class="btn btn-disabled btn-store">Coming Soon</span>
           </div>
         </div>
       </div>
