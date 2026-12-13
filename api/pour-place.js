@@ -38,7 +38,7 @@ export function render(place) {
     : '<div class="eyebrow">Pour Decisions</div>\n<div class="hr"></div>\n' +
       '<h1 class="name small">This link is incomplete</h1>\n' +
       '<p class="msg">Ask your friend to share the place again from Pour Decisions.</p>\n' +
-      '<a class="open" href="/">Go to therainyday.co</a>\n';
+      '<a class="open" href="/">Back to the home page</a>\n';
   return '<!doctype html>\n<html lang="en">\n<head>\n' +
     '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
     '<title>' + e(title) + '</title>\n' +
@@ -57,7 +57,7 @@ export function render(place) {
     '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
     '<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">\n' +
     '<style>\n' + CSS + '</style>\n</head>\n<body>\n<main class="page">\n' + body +
-    '<footer class="foot"><div class="wm">Pour<br>Decisions<i></i></div><div class="site">The Rainy Day Company</div></footer>\n' +
+    '<footer class="foot"><div class="wm quiet"><i></i>Pour Decisions</div></footer>\n' +
     '</main>\n</body>\n</html>\n';
 }
 
@@ -80,7 +80,6 @@ const CSS = [
   '.maps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}',
   '.maps a{min-height:46px;border:1px solid rgba(243,240,232,.5);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase}',
   '.foot{margin-top:30px;padding-top:16px;border-top:1px solid rgba(197,192,182,.28);display:flex;justify-content:space-between;align-items:flex-end}',
-  '.wm{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;line-height:.9;letter-spacing:.05em;text-transform:uppercase}',
-  '.wm i{display:block;width:26px;height:3px;background:#B5682A;margin-top:5px}',
-  '.site{font-family:"Barlow Condensed",sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C5C0B6}',
+  '.wm.quiet{display:flex;align-items:center;gap:8px;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C5C0B6}',
+  '.wm.quiet i{display:block;width:14px;height:2px;background:#B5682A}',
 ].join('\n') + '\n';
