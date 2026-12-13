@@ -84,3 +84,14 @@ export function escapeHtml(value) {
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 }
+
+// Link preview title: "<Place name> · via Pour Decisions". A long name is cut with an ellipsis (40 characters,
+// same as the apps' PlaceLink.previewTitle); the suffix is never cut. The suffix makes the "therainyday.co" line
+// under the title read as the app's site, not the place's owner (Dec 13, 2026).
+export const PREVIEW_NAME_LIMIT = 40;
+
+export function previewTitle(name) {
+  const chars = Array.from(String(name).trim());
+  const shown = chars.length > PREVIEW_NAME_LIMIT ? chars.slice(0, PREVIEW_NAME_LIMIT).join('').trimEnd() + '\u2026' : chars.join('');
+  return shown + ' \u00B7 via Pour Decisions';
+}

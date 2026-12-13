@@ -3,7 +3,7 @@
 // Renders the place from the link itself, with Open Graph tags so forwarded links show the place card.
 // No database, no tracking, no auto-redirect to the app (that shows an error when the app is missing).
 
-import { parsePlace, placeQuery, appleMapsUrl, googleMapsUrl, escapeHtml } from './_pour/place.js';
+import { parsePlace, placeQuery, appleMapsUrl, googleMapsUrl, escapeHtml, previewTitle } from './_pour/place.js';
 
 const SITE = 'https://www.therainyday.co';
 
@@ -18,9 +18,10 @@ export default function handler(req, res) {
 
 export function render(place) {
   const q = place ? placeQuery(place) : '';
-  const title = place ? place.name + ' \u00B7 Pour Decisions' : 'Pour Decisions';
+  const title = place ? previewTitle(place.name) : 'Pour Decisions';
+  // Description: "type · address" only, no "shared from" tail (Dec 13, 2026).
   const description = place
-    ? [place.typeLabel, place.address].filter(Boolean).join(' \u00B7 ') + ' \u2014 shared from Pour Decisions'
+    ? [place.typeLabel, place.address].filter(Boolean).join(' \u00B7 ')
     : 'A place shared from Pour Decisions';
   const image = place ? SITE + '/api/pour-card?' + q : SITE + '/pour-share-card.png';
   const pageUrl = place ? SITE + '/pour/p?' + q : SITE + '/pour/p';
@@ -38,7 +39,7 @@ export function render(place) {
     : '<div class="eyebrow">Pour Decisions</div>\n<div class="hr"></div>\n' +
       '<h1 class="name small">This link is incomplete</h1>\n' +
       '<p class="msg">Ask your friend to share the place again from Pour Decisions.</p>\n' +
-      '<a class="open" href="/">Go to therainyday.co</a>\n';
+      '<a class="open" href="/">Back to the home page</a>\n';
   return '<!doctype html>\n<html lang="en">\n<head>\n' +
     '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
     '<title>' + e(title) + '</title>\n' +
@@ -52,12 +53,13 @@ export function render(place) {
     '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' +
     '<meta name="twitter:card" content="summary_large_image">\n' +
     '<meta name="twitter:title" content="' + e(title) + '">\n' +
+    '<meta name="twitter:description" content="' + e(description) + '">\n' +
     '<meta name="twitter:image" content="' + e(image) + '">\n' +
     '<meta name="theme-color" content="#2E2A26">\n' +
     '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
     '<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">\n' +
     '<style>\n' + CSS + '</style>\n</head>\n<body>\n<main class="page">\n' + body +
-    '<footer class="foot"><div class="wm">Pour<br>Decisions<i></i></div><div class="site">The Rainy Day Company</div></footer>\n' +
+    '<footer class="foot"><div class="wm quiet"><i></i>Pour Decisions</div></footer>\n' +
     '</main>\n</body>\n</html>\n';
 }
 
@@ -80,7 +82,6 @@ const CSS = [
   '.maps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}',
   '.maps a{min-height:46px;border:1px solid rgba(243,240,232,.5);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase}',
   '.foot{margin-top:30px;padding-top:16px;border-top:1px solid rgba(197,192,182,.28);display:flex;justify-content:space-between;align-items:flex-end}',
-  '.wm{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;line-height:.9;letter-spacing:.05em;text-transform:uppercase}',
-  '.wm i{display:block;width:26px;height:3px;background:#B5682A;margin-top:5px}',
-  '.site{font-family:"Barlow Condensed",sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C5C0B6}',
+  '.wm.quiet{display:flex;align-items:center;gap:8px;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C5C0B6}',
+  '.wm.quiet i{display:block;width:14px;height:2px;background:#B5682A}',
 ].join('\n') + '\n';
