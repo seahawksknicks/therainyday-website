@@ -3,7 +3,7 @@
 // Renders the place from the link itself, with Open Graph tags so forwarded links show the place card.
 // No database, no tracking, no auto-redirect to the app (that shows an error when the app is missing).
 
-import { parsePlace, placeQuery, appleMapsUrl, googleMapsUrl, escapeHtml } from './_pour/place.js';
+import { parsePlace, placeQuery, appleMapsUrl, googleMapsUrl, escapeHtml, previewTitle } from './_pour/place.js';
 
 const SITE = 'https://www.therainyday.co';
 
@@ -18,9 +18,10 @@ export default function handler(req, res) {
 
 export function render(place) {
   const q = place ? placeQuery(place) : '';
-  const title = place ? place.name + ' \u00B7 Pour Decisions' : 'Pour Decisions';
+  const title = place ? previewTitle(place.name) : 'Pour Decisions';
+  // Description: "type · address" only, no "shared from" tail (Dec 13, 2026).
   const description = place
-    ? [place.typeLabel, place.address].filter(Boolean).join(' \u00B7 ') + ' \u2014 shared from Pour Decisions'
+    ? [place.typeLabel, place.address].filter(Boolean).join(' \u00B7 ')
     : 'A place shared from Pour Decisions';
   const image = place ? SITE + '/api/pour-card?' + q : SITE + '/pour-share-card.png';
   const pageUrl = place ? SITE + '/pour/p?' + q : SITE + '/pour/p';
@@ -52,6 +53,7 @@ export function render(place) {
     '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' +
     '<meta name="twitter:card" content="summary_large_image">\n' +
     '<meta name="twitter:title" content="' + e(title) + '">\n' +
+    '<meta name="twitter:description" content="' + e(description) + '">\n' +
     '<meta name="twitter:image" content="' + e(image) + '">\n' +
     '<meta name="theme-color" content="#2E2A26">\n' +
     '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
