@@ -7,6 +7,12 @@
           { "/": "/drink", "?": { "id": "?*" }, "comment": "Shared drink links" },
           { "/": "/drink.html", "?": { "id": "?*" }, "comment": "Shared drink links (current app format)" }
         ]
+      },
+      {
+        "appIDs": ["YQ976WND74.co.therainyday.pourdecisions"],
+        "components": [
+          { "/": "/pour/*", "comment": "Pour Decisions shared places (/pour/p)" }
+        ]
       }
     ]
   }

@@ -8,5 +8,16 @@
         "E6:FE:26:47:F2:16:51:25:75:67:32:3C:9B:0F:30:1F:4D:BE:7A:C9:41:4C:66:37:02:D6:4F:B4:14:00:5C:E5"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "co.therainyday.pourdecisions",
+      "sha256_cert_fingerprints": [
+        "F2:EB:C9:26:32:ED:EF:F4:66:2B:EE:2B:84:2E:99:66:E0:C1:6E:DD:2C:EB:1F:24:76:E5:A7:95:F2:E9:84:50",
+        "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00"
+      ]
+    }
   }
 ]
