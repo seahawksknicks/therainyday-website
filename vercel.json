@@ -43,6 +43,14 @@
     {
       "source": "/drink.html",
       "destination": "/api/drink"
+    },
+    {
+      "source": "/pour/p",
+      "destination": "/api/pour-place"
+    },
+    {
+      "source": "/pour/p.html",
+      "destination": "/api/pour-place"
     }
   ],
   "functions": {
