@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Fri Dec 11, 2026, 8:20 AM ET",
+  "asOf": "Mon Dec 14, 2026, 8:20 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -42,12 +42,6 @@
       {
         "title": "Choose what to do with the draft Builder and Reviewer baseline rules",
         "meta": "Send them as working rules, tweak first, or not now.",
-        "status": "Waiting",
-        "tone": "warning"
-      },
-      {
-        "title": "Let the Pour Decisions Builder set up the Apple side",
-        "meta": "Greg approved the first test build. It needs an Apple app ID, a distribution profile and a store app record, which only Greg can approve. Not updated since Dec 4.",
         "status": "Waiting",
         "tone": "warning"
       }
@@ -117,7 +111,7 @@
   "inProgress": [
     {
       "title": "Libations 3.0.2: one expert AI for every drink",
-      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review passed the faster recipe-filling work on Dec 9, and the \"never say estimated\" work on Dec 10. Everything still runs behind switches that are off. The live app is untouched.",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review passed the faster recipe-filling work on Dec 9, and the \"never say estimated\" work on Dec 10. Everything still runs behind switches that are off. The live app is untouched. Libations building and review are paused until Dec 15 because usage hit today's limit.",
       "status": "In progress"
     },
     {
@@ -128,8 +122,8 @@
     },
     {
       "title": "No emojis in drink card text (both phones)",
-      "meta": "Greg set this rule on Dec 10. It is built on both phones, switched off. Review found one real gap: a drink name that is only an emoji could save blank. The fixes are lined up and wait for usage to drop. Not released.",
-      "status": "Fixes queued",
+      "meta": "Greg set this rule on Dec 10. It is built on both phones, switched off. The Builder has made every fix review asked for, including the emoji-only name that could save blank, and they wait for review, which is paused until Dec 15. Not released.",
+      "status": "Waiting for review",
       "tone": "warning"
     },
     {
@@ -139,7 +133,7 @@
     },
     {
       "title": "Share popup fixes for 3.0.2 (iPhone)",
-      "meta": "Passed review on every iPhone 3.0.2 branch. Not released. The live 3.0.1 version is untouched.",
+      "meta": "Passed review on all of the iPhone 3.0.2 work. Not released. The live 3.0.1 version is untouched.",
       "status": "In progress"
     },
     {
@@ -153,9 +147,14 @@
       "status": "Next build"
     },
     {
-      "title": "First Pour Decisions test build (iPhone)",
-      "meta": "Greg approved a first build for internal testers. Nothing is uploaded yet. It is waiting on the Apple setup above.",
-      "status": "In progress"
+      "title": "Pour Decisions test builds (iPhone)",
+      "meta": "Build 9 went to the Rainy Day internal testers on TestFlight on Dec 14. It adds a profile page, a two-choice Delete account and a bigger share card, on top of sharing a place from a map, favorites and notes, and filters. Greg approved each step. Not in the App Store.",
+      "status": "Ready to try"
+    },
+    {
+      "title": "Test the newer AI model (Sonnet 5.5) for drink accuracy",
+      "meta": "Greg asked on Dec 12 that the accuracy test include it next to today's model, and switch only if it is at least as accurate. Queued behind the paused Libations work.",
+      "status": "Queued"
     }
   ],
   "onHold": [
@@ -209,6 +208,62 @@
   ],
   "doneThisWeek": [
     {
+      "title": "Pour Decisions build 9 is on TestFlight for Greg and Rachael",
+      "lead": "Dec 14",
+      "meta": "Internal testers only. Greg approved the upload at 7:01 AM.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Pour Decisions account delete is live, with a fix that also helps Libations",
+      "lead": "Dec 14",
+      "meta": "Greg approved the server change. Delete now offers \"Delete my Pour Decisions data\" or \"Delete my login and Libations account too\". A new storage rule also lets people delete their own drink photos, which Libations' own photo cleanup needed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Libations database permissions tightened on production",
+      "lead": "Dec 13",
+      "meta": "Greg approved. Signed-in users can no longer empty a table, and signed-out visitors have nothing. The apps work as before.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Greg and Rachael's Libations drinks with a place now show in Pour Decisions",
+      "lead": "Dec 13",
+      "meta": "Greg said \"Looks good\". Added in one step and fully undoable. Nothing in Libations changed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Share a place to Pour Decisions in one tap, and share cards on the website are live",
+      "lead": "Dec 13",
+      "meta": "Greg approved the website update. He chose no new domain, and the link preview reads \"<Place> · via Pour Decisions\".",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Pour Decisions got favorites, private notes, filters and Directions",
+      "lead": "Dec 13",
+      "meta": "Merged after Greg's OK.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Greg set Libations to be smart but not a dictator",
+      "lead": "Dec 13",
+      "meta": "If a person enters their own ingredients, the app never overrides them. It may offer its recipe. Name-only adds still get the full AI recipe.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "title": "Greg set the Libations yardstick",
+      "lead": "Dec 12",
+      "meta": "Simple to use, accurate every time, and surprising in what it can do.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
       "lead": "Dec 10",
       "title": "Greg approved the plan for AI-written recipe steps",
       "meta": "Nothing is released. Building waits for usage to drop.",
@@ -254,34 +309,6 @@
       "lead": "Dec 8",
       "title": "Greg approved the wait screen for adding a drink by name",
       "meta": "It shows \"Filling recipe…\" for up to 20 seconds. If the fill fails, nothing is saved and the user sees \"Couldn't fill this recipe. Try again.\" with their form kept.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Dec 7",
-      "title": "Share popup fixes passed review on iPhone",
-      "meta": "For 3.0.2 only; nothing released.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Dec 7",
-      "title": "Libations 3.0.1 went live on the iPhone App Store",
-      "meta": "Live since 1:15 AM ET on Dec 7. Android 2.4.8 has been live on Google Play since Dec 6. Known misses on a few web pages go into 3.0.2.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Dec 7",
-      "title": "Greg set the rule that a cocktail is never saved with only a name",
-      "meta": "On a name-only add, the app fills and saves the full recipe first, then writes tasting notes from that saved recipe.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Dec 6",
-      "title": "Greg set the 3.0.2 plan",
-      "meta": "Speed targets, a $20 testing cap, one Wine category with subcategories, and Android matching iPhone.",
       "status": "Done",
       "tone": "success"
     }
