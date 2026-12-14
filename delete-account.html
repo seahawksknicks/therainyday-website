@@ -224,6 +224,56 @@
       font-size: 0.75rem;
       color: rgba(138,128,120,0.5);
     }
+
+    /* Pour Decisions section (added Dec 13, 2026): same page layout, set apart with the Pour Decisions
+       charcoal, cream, stone and copper palette and a copper rule. */
+    .pd-section {
+      margin-top: 4rem;
+      padding: 2.25rem 1.75rem 1.5rem;
+      background: #2E2A26;
+      border: 1px solid rgba(197,192,182,0.28);
+      border-top: 3px solid #B5682A;
+      border-radius: 2px;
+    }
+    .pd-section .pd-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #D08A52;
+      margin-bottom: 0.6rem;
+    }
+    .pd-section h2.pd-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      color: #F3F0E8;
+      margin: 0 0 1.25rem;
+      padding: 0 0 1.25rem;
+      border-top: none;
+      border-bottom: 1px solid rgba(197,192,182,0.28);
+    }
+    .pd-section h3 {
+      color: #D9A276;
+    }
+    .pd-section p, .pd-section li { color: #C5C0B6; }
+    .pd-section p strong, .pd-section li strong { color: #F3F0E8; }
+    .pd-section a { color: #E3B48A; border-bottom-color: rgba(181,104,42,0.55); }
+    .pd-section .highlight-box {
+      background: rgba(243,240,232,0.05);
+      border-color: rgba(197,192,182,0.25);
+      border-left-color: #B5682A;
+    }
+    .pd-section .steps li::before {
+      background: #2E2A26;
+      border-color: #B5682A;
+      color: #E3B48A;
+    }
+    .pd-section .steps ul { list-style: disc; margin: 0.6rem 0 0 0.2rem; }
+    .pd-section .steps ul li { padding-left: 0; margin-bottom: 0.6rem; }
+    .pd-section .steps ul li::before { content: none; }
+    @media (max-width: 520px) {
+      .pd-section { padding: 1.75rem 1.15rem 1rem; }
+    }
   </style>
 </head>
 <body>
@@ -295,6 +345,57 @@
 
     <h2>Questions?</h2>
     <p>If you have any questions about account deletion or data retention, email us at <a href="mailto:contact@therainyday.co">contact@therainyday.co</a>. For full details on how we handle your data, see our <a href="privacy.html">Privacy Policy</a>.</p>
+
+
+    <section class="pd-section" id="pour-decisions">
+      <p class="pd-label">Pour Decisions</p>
+      <h2 class="pd-title">Delete Your Pour Decisions Data</h2>
+
+      <div class="highlight-box">
+        <p><strong>The short version:</strong> you can delete your Pour Decisions data at any time from inside the app, or by emailing us. From the same screen in the app you can also delete your login and your Libations account, if you want everything gone.</p>
+      </div>
+
+      <h3>Delete from inside the app</h3>
+      <ol class="steps">
+        <li>Open the <strong>Pour Decisions</strong> app on your iPhone or Android phone.</li>
+        <li>Sign in if you aren't already.</li>
+        <li>Tap the <strong>Profile</strong> tab.</li>
+        <li>Tap <strong>Delete account</strong>.</li>
+        <li>Choose what to delete:
+          <ul>
+            <li><strong>Delete my Pour Decisions data</strong> removes your Pour Decisions data right away and signs you out. Your login and your Libations account stay.</li>
+            <li><strong>Delete my login and Libations account too</strong> removes your Pour Decisions data, your login and your Libations account and data. You will be asked to confirm, because this cannot be undone.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h3>Delete by email</h3>
+      <p>If you can't open the app, email <a href="mailto:contact@therainyday.co">contact@therainyday.co</a> from the address on your account with the subject line <strong>"Delete My Pour Decisions Data"</strong>. If you want your login and Libations account deleted too, say so in the email. We will process the request within 7 business days. We may ask for extra information to confirm the account is yours.</p>
+
+      <h3>What gets deleted</h3>
+      <p>When you delete your Pour Decisions data, we remove:</p>
+      <ul>
+        <li>Your saved places, including whether you have been there or want to go</li>
+        <li>Your visits and what you drank</li>
+        <li>The names of people you drank with</li>
+        <li>Your private notes and your favorites</li>
+        <li>Your custom tags</li>
+        <li>Any map sharing you set up, and any maps shared with you</li>
+      </ul>
+
+      <h3>What stays</h3>
+      <ul>
+        <li><strong>Your login</strong> (your email and password, or Apple or Google sign-in) stays, because it is shared with Libations.</li>
+        <li><strong>Your Libations account and everything in it</strong> stays untouched.</li>
+      </ul>
+      <p>If you choose to delete your login too, your login and your Libations account and data are deleted as well.</p>
+
+      <h3>Delete your login another way</h3>
+      <p>You can also delete your login from the <strong>Libations</strong> app: open Libations, go to <strong>Profile</strong>, tap the gear, scroll down and tap <strong>Delete Account</strong>. Or follow the Libations steps above on this page. <strong>Deleting your login also deletes your Libations account and data.</strong></p>
+
+      <h3>Questions?</h3>
+      <p>Email <a href="mailto:contact@therainyday.co">contact@therainyday.co</a>. For full details on how Pour Decisions handles your data, see the <a href="/privacy#pour-decisions">Pour Decisions section of our Privacy Policy</a>.</p>
+    </section>
 
   </div>
 

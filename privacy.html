@@ -193,6 +193,53 @@
       font-size: 0.75rem;
       color: rgba(138,128,120,0.5);
     }
+
+    /* Pour Decisions section (added Dec 13, 2026): same page layout, set apart with the Pour Decisions
+       charcoal, cream, stone and copper palette and a copper rule. */
+    .pd-section {
+      margin-top: 4rem;
+      padding: 2.25rem 1.75rem 1.5rem;
+      background: #2E2A26;
+      border: 1px solid rgba(197,192,182,0.28);
+      border-top: 3px solid #B5682A;
+      border-radius: 2px;
+    }
+    .pd-section .pd-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #D08A52;
+      margin-bottom: 0.6rem;
+    }
+    .pd-section h2.pd-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      color: #F3F0E8;
+      margin: 0 0 1.25rem;
+      padding: 0 0 1.25rem;
+      border-top: none;
+      border-bottom: 1px solid rgba(197,192,182,0.28);
+    }
+    .pd-section h3 {
+      color: #D9A276;
+    }
+    .pd-section p, .pd-section li { color: #C5C0B6; }
+    .pd-section p strong, .pd-section li strong { color: #F3F0E8; }
+    .pd-section a { color: #E3B48A; border-bottom-color: rgba(181,104,42,0.55); }
+    .pd-section .highlight-box {
+      background: rgba(243,240,232,0.05);
+      border-color: rgba(197,192,182,0.25);
+      border-left-color: #B5682A;
+    }
+    .pd-section .steps li::before {
+      background: #2E2A26;
+      border-color: #B5682A;
+      color: #E3B48A;
+    }
+    @media (max-width: 520px) {
+      .pd-section { padding: 1.75rem 1.15rem 1rem; }
+    }
   </style>
 </head>
 <body>
@@ -215,7 +262,7 @@
     </div>
 
     <h2>1. Who We Are</h2>
-    <p>This policy applies specifically to Libations. Our other apps — including Level Up — have their own privacy policies linked from the Rainy Day Company homepage.</p>
+    <p>This policy applies specifically to Libations and, in the Pour Decisions section below, to Pour Decisions. Our other apps — including Level Up — have their own privacy policies linked from the Rainy Day Company homepage.</p>
     <p>This Privacy Policy applies to <strong>Libations</strong> and any other apps or services ("Services") provided by <strong>The Rainy Day Company</strong> ("Company," "we," "us," or "our"), reachable at <a href="mailto:contact@therainyday.co">contact@therainyday.co</a> and operated through <a href="https://therainyday.co">therainyday.co</a>.</p>
     <p>By using our Services, you agree to the collection and use of information as described in this Policy.</p>
 
@@ -318,6 +365,50 @@
       <strong>The Rainy Day Company</strong><br />
       <a href="mailto:contact@therainyday.co">contact@therainyday.co</a>
     </p>
+
+
+    <section class="pd-section" id="pour-decisions">
+      <p class="pd-label">Pour Decisions</p>
+      <h2 class="pd-title">Pour Decisions</h2>
+      <p><em>This section applies to Pour Decisions, our map app for places to drink. The sections above apply to Libations. Pour Decisions uses the same login as Libations. Pour Decisions is for adults of legal drinking age (21 or older in the United States).</em></p>
+
+      <div class="highlight-box">
+        <p><strong>The short version:</strong> Pour Decisions keeps your map of places, and what you drank there, for you. We do not show ads and we do not sell your information.</p>
+      </div>
+
+      <h3>What Pour Decisions stores</h3>
+      <ul>
+        <li><strong>Your account:</strong> your email address, and your name if you sign in with Apple or Google. This is the same login you use for Libations.</li>
+        <li><strong>Places you save:</strong> the name, address and type of each place, whether you have been there or want to go, and any style tags you choose.</li>
+        <li><strong>Visits:</strong> the places you have been, the date if you add one, and what you drank. If you link a drink from Libations, only the drink's name is kept with the visit.</li>
+        <li><strong>People you drank with:</strong> names you type in yourself. These stay private to you. They are never shown to anyone else, and they are not matched to anyone's account.</li>
+        <li><strong>Notes and favorites:</strong> your private notes on a place and the places you mark as favorites. Notes are only ever visible to you.</li>
+      </ul>
+      <p>Pour Decisions does not ask for ratings, photos or your contacts.</p>
+
+      <h3>Location</h3>
+      <p>Pour Decisions asks to use your location only while the app is open, when you tap "I'm here" or choose to center the map on you. Your location is used to find places near you and to show where you are on the map. We do not track you in the background, and we do not keep a history of where you have been. We keep only the places you choose to save.</p>
+
+      <h3>Finding places and showing the map</h3>
+      <p>When you search for a place, the words you type (and your location when you use "I'm here") are sent to Apple Maps on iPhone, or to Google Maps on Android, to find matching places. If you share a Google Maps or Apple Maps link into the app, the app reads that link to find the place's name and address. Map pictures come from OpenFreeMap, using OpenStreetMap data; to draw the map, your phone asks for the part of the map you are looking at.</p>
+
+      <h3>Sharing</h3>
+      <ul>
+        <li><strong>Sharing a place:</strong> when you text a place to a friend, the link carries only public facts about the place (its name, address, location and type). It does not include your visits, notes, favorites or who you were with.</li>
+        <li><strong>Sharing your map with people you choose:</strong> you can let specific people see your map. They can see the places you have saved, your visits and what you drank. They cannot see your notes or the names of the people you drank with. You choose who, and you can stop sharing at any time.</li>
+      </ul>
+
+      <h3>Who helps us run it</h3>
+      <p>Your Pour Decisions information is stored securely with the same sign-in and storage provider that Libations uses. Apple and Google provide the place search described above, and OpenFreeMap provides map pictures. We do not use advertising or analytics services in Pour Decisions, and we do not sell or rent your information.</p>
+
+      <h3>Keeping and deleting your information</h3>
+      <p>We keep your Pour Decisions information until you delete it. To delete it, open Pour Decisions, go to <strong>Profile</strong>, tap <strong>Delete account</strong>, and choose <strong>Delete my Pour Decisions data</strong>. This permanently removes your places, visits, drinks, notes and favorites, and any map sharing, right away. Your login and your Libations account are kept.</p>
+      <p>To delete your login as well, choose <strong>Delete my login and Libations account too</strong> on the same screen in Pour Decisions, use <strong>Delete Account</strong> in the Libations app, or follow the steps on our <a href="/delete-account#pour-decisions">Delete Your Account</a> page. Any of these deletes your login and your Libations account and data too.</p>
+      <p>You can also email <a href="mailto:contact@therainyday.co">contact@therainyday.co</a> from the address on your account and ask us to delete your Pour Decisions information.</p>
+
+      <h3>Questions</h3>
+      <p>Email <a href="mailto:contact@therainyday.co">contact@therainyday.co</a>.</p>
+    </section>
 
   </div>
 
