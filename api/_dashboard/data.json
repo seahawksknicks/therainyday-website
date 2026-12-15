@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Mon Dec 14, 2026, 8:20 AM ET",
+  "asOf": "Tue Dec 15, 2026, 8:30 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -111,18 +111,18 @@
   "inProgress": [
     {
       "title": "Libations 3.0.2: one expert AI for every drink",
-      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review passed the faster recipe-filling work on Dec 9, and the \"never say estimated\" work on Dec 10. Everything still runs behind switches that are off. The live app is untouched. Libations building and review are paused until Dec 15 because usage hit today's limit.",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review passed the faster recipe-filling work on Dec 9, and the \"never say estimated\" work on Dec 10. Everything still runs behind switches that are off. The live app is untouched. Review is limited by weekly usage, which resets Thursday.",
       "status": "In progress"
     },
     {
-      "title": "Fix the places the AI is not given what the app already knows",
-      "meta": "Greg's rule stands: a cocktail is never left with only a name. The Builder has now handed in the last planned fix round, which also covers adding drinks in bulk, sharing and saving from Recommend, and it is waiting for review. Switched off until it passes review.",
-      "status": "Waiting for review",
+      "title": "Recipe fix: every drink gets a proper recipe (both phones)",
+      "meta": "Greg said yes on Dec 15. A known classic like the Last Word gets the saved classic recipe every time. A menu drink with its own ingredients keeps them and gets a recipe built like an expert mixologist would, with a small note when the app adds something to balance it. Built on both phones, switched off, and in review now. Not released.",
+      "status": "In review",
       "tone": "warning"
     },
     {
       "title": "No emojis in drink card text (both phones)",
-      "meta": "Greg set this rule on Dec 10. It is built on both phones, switched off. The Builder has made every fix review asked for, including the emoji-only name that could save blank, and they wait for review, which is paused until Dec 15. Not released.",
+      "meta": "Greg set this rule on Dec 10. It is built on both phones, switched off. The Builder has made every fix review asked for, including the emoji-only name that could save blank, and they wait for review, which waits for room under the weekly usage limit. Not released.",
       "status": "Waiting for review",
       "tone": "warning"
     },
@@ -155,6 +155,10 @@
       "title": "Test the newer AI model (Sonnet 5.5) for drink accuracy",
       "meta": "Greg asked on Dec 12 that the accuracy test include it next to today's model, and switch only if it is at least as accurate. Queued behind the paused Libations work.",
       "status": "Queued"
+    },
+    {
+      "title": "Pour Decisions picks up Libations drinks automatically",
+      "meta": "Greg approved on Dec 14. Drinks given a place in Libations now appear on the Pour Decisions map within seconds, and it is fully undoable. It is switched on for Rachael, with her three drinks showing. It is off for everyone else. Place types now default to Bars & Restaurants instead of Other."
     }
   ],
   "onHold": [
@@ -207,6 +211,24 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "title": "Pour Decisions link to Libations is built, live and checked",
+      "status": "Done",
+      "lead": "Dec 15",
+      "meta": "Rachael's link was switched on at 7:31 AM and her drinks show on her map. Two place-type fixes are live."
+    },
+    {
+      "title": "Greg set the rule for custom vs. classic drinks",
+      "status": "Done",
+      "lead": "Dec 15",
+      "meta": "A classic's name with different menu ingredients keeps the menu's ingredients and gets a custom recipe. No notes about how the app works on drink cards; a short note only when the app adds an ingredient, removable with the ×."
+    },
+    {
+      "title": "Greg approved the recipe fix build",
+      "status": "Done",
+      "lead": "Dec 15",
+      "meta": "Build only, both phones. Nothing released."
+    },
     {
       "title": "Pour Decisions build 9 is on TestFlight for Greg and Rachael",
       "lead": "Dec 14",
@@ -295,20 +317,6 @@
       "lead": "Dec 10",
       "title": "An Add Drink test failure was a test problem, not an app problem",
       "meta": "The Builder found the test screen was set up wrongly, fixed it, and all 10 Add Drink screen tests now pass. The app itself did not change.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Dec 9",
-      "title": "Review passed the faster recipe-filling work",
-      "meta": "No blocking problems. Still switched off and not released.",
-      "status": "Done",
-      "tone": "success"
-    },
-    {
-      "lead": "Dec 8",
-      "title": "Greg approved the wait screen for adding a drink by name",
-      "meta": "It shows \"Filling recipe…\" for up to 20 seconds. If the fill fails, nothing is saved and the user sees \"Couldn't fill this recipe. Try again.\" with their form kept.",
       "status": "Done",
       "tone": "success"
     }
