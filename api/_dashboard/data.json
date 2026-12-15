@@ -158,7 +158,8 @@
     },
     {
       "title": "Pour Decisions picks up Libations drinks automatically",
-      "meta": "Greg approved on Dec 14. Drinks given a place in Libations now appear on the Pour Decisions map within seconds, and it is fully undoable. It is switched on for Rachael, with her three drinks showing. It is off for everyone else. Place types now default to Bars & Restaurants instead of Other."
+      "meta": "Greg approved on Dec 14. Drinks given a place in Libations now appear on the Pour Decisions map within seconds, and it is fully undoable. It is switched on for Rachael, with her three drinks showing. It is off for everyone else. Place types now default to Bars & Restaurants instead of Other.",
+      "status": "In progress"
     }
   ],
   "onHold": [
