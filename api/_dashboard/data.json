@@ -1,8 +1,14 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Tue Dec 15, 2026, 8:30 AM ET",
+  "asOf": "Wed Dec 16, 2026, 8:25 AM ET",
   "waitingOnYou": {
     "greg": [
+      {
+        "title": "Decide whether recipe steps need an extra check",
+        "meta": "The new AI process only checks that a recipe has steps, not that the steps fit the drink. Asked this morning. The suggestion is no extra check for now, and to look again only if real testing shows steps that don't fit.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
       {
         "title": "Approve three small database fixes for 3.0.2",
         "meta": "Saving a mocktail, saving a new beer, wine or spirit, and sharing a whisky with a subtype. The fixes are ready; they wait on Greg's typed OK.",
@@ -78,6 +84,12 @@
   },
   "needsDecision": [
     {
+      "title": "Decide whether recipe steps need an extra check",
+      "meta": "The new AI process only checks that a recipe has steps, not that the steps fit the drink. Asked this morning. The suggestion is no extra check for now, and to look again only if real testing shows steps that don't fit.",
+      "status": "Waiting",
+      "tone": "warning"
+    },
+    {
       "title": "Approve three small database fixes for 3.0.2",
       "meta": "Saving a mocktail, saving a new beer, wine or spirit, and sharing a whisky with a subtype. The fixes are ready; they wait on Greg's typed OK.",
       "status": "Waiting",
@@ -110,15 +122,19 @@
   ],
   "inProgress": [
     {
+      "title": "From-scratch AI for every way a drink is added (both phones)",
+      "meta": "Greg approved on Dec 16 a side copy, switched off, not for live users. A first version is built on both phones. It has not had the independent review yet. Tasting style and notes are not hooked up on iPhone yet, and the syrup recipe is not saved on iPhone yet. Not released.",
+      "status": "In progress"
+    },
+    {
       "title": "Libations 3.0.2: one expert AI for every drink",
-      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. Review passed the faster recipe-filling work on Dec 9, and the \"never say estimated\" work on Dec 10. Everything still runs behind switches that are off. The live app is untouched. Review is limited by weekly usage, which resets Thursday.",
+      "meta": "Greg approved the plan on Dec 6, with a $20 testing cap. The from-scratch version is the side copy above. Everything still runs behind switches that are off. The live app is untouched.",
       "status": "In progress"
     },
     {
       "title": "Recipe fix: every drink gets a proper recipe (both phones)",
-      "meta": "Greg said yes on Dec 15. A known classic like the Last Word gets the saved classic recipe every time. A menu drink with its own ingredients keeps them and gets a recipe built like an expert mixologist would, with a small note when the app adds something to balance it. Built on both phones, switched off, and in review now. Not released.",
-      "status": "In review",
-      "tone": "warning"
+      "meta": "Greg said yes on Dec 15. Later rounds stopped on how the app judges ingredient wording. That word-rule work is held, and the from-scratch side copy is the path now. Not released.",
+      "status": "Held"
     },
     {
       "title": "No emojis in drink card text (both phones)",
@@ -148,7 +164,7 @@
     },
     {
       "title": "Pour Decisions test builds (iPhone)",
-      "meta": "Build 9 went to the Rainy Day internal testers on TestFlight on Dec 14. It adds a profile page, a two-choice Delete account and a bigger share card, on top of sharing a place from a map, favorites and notes, and filters. Greg approved each step. Not in the App Store.",
+      "meta": "Build 16 went to the Rainy Day internal testers on TestFlight on Dec 15. It has the one selected Show filter, and Visits shows the same four choices: All, Favorites only, Been there, and Want to go. Not in the App Store.",
       "status": "Ready to try"
     },
     {
@@ -160,6 +176,16 @@
       "title": "Pour Decisions picks up Libations drinks automatically",
       "meta": "Greg approved on Dec 14. Drinks given a place in Libations now appear on the Pour Decisions map within seconds, and it is fully undoable. It is switched on for Rachael, with her three drinks showing. It is off for everyone else. Place types now default to Bars & Restaurants instead of Other.",
       "status": "In progress"
+    },
+    {
+      "title": "Recommend, planned from scratch",
+      "meta": "Greg liked the from-scratch plan on Dec 15. Each category and subcategory keeps its own taste picture, including whiskey on its own. Planning only.",
+      "status": "Planning"
+    },
+    {
+      "title": "Menus with several drinks should start with none selected",
+      "meta": "Greg noted on Dec 16 that the selection still starts with every drink selected. He wants none selected, with Select all. Kept as a side item beside the AI work.",
+      "status": "Side item"
     }
   ],
   "onHold": [
@@ -213,75 +239,106 @@
   ],
   "doneThisWeek": [
     {
+      "lead": "Dec 16",
+      "title": "Greg said no extra check for now on whether a recipe line is really the menu ingredient",
+      "meta": "Look again only if real testing shows the AI dropping a menu ingredient.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 16",
+      "title": "Greg approved the from-scratch AI process on a side copy",
+      "meta": "Switched off. Not for live users. A known classic or a known bottle reuses the saved tasting style and tasting notes unless the ingredients changed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 16",
+      "title": "Greg chose \"anise liqueur (pastis)\" when a menu says Anise",
+      "meta": "The menu word stays, and pastis still shows. No extra AI check.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 15",
+      "title": "Pour Decisions build 16 is on TestFlight for the internal testers",
+      "meta": "One selected Show filter, and Visits shows the same four choices. Internal testers only.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 15",
       "title": "Pour Decisions link to Libations is built, live and checked",
+      "meta": "Rachael's link was switched on at 7:31 AM and her drinks show on her map. Two place-type fixes are live.",
       "status": "Done",
-      "lead": "Dec 15",
-      "meta": "Rachael's link was switched on at 7:31 AM and her drinks show on her map. Two place-type fixes are live."
+      "tone": "success"
     },
     {
+      "lead": "Dec 15",
       "title": "Greg set the rule for custom vs. classic drinks",
+      "meta": "A classic's name with different menu ingredients keeps the menu's ingredients and gets a custom recipe. No notes about how the app works on drink cards; a short note only when the app adds an ingredient, removable with the ×.",
       "status": "Done",
-      "lead": "Dec 15",
-      "meta": "A classic's name with different menu ingredients keeps the menu's ingredients and gets a custom recipe. No notes about how the app works on drink cards; a short note only when the app adds an ingredient, removable with the ×."
+      "tone": "success"
     },
     {
+      "lead": "Dec 15",
       "title": "Greg approved the recipe fix build",
+      "meta": "Build only, both phones. Nothing released.",
       "status": "Done",
-      "lead": "Dec 15",
-      "meta": "Build only, both phones. Nothing released."
+      "tone": "success"
     },
     {
-      "title": "Pour Decisions build 9 is on TestFlight for Greg and Rachael",
       "lead": "Dec 14",
+      "title": "Pour Decisions build 9 is on TestFlight for Greg and Rachael",
       "meta": "Internal testers only. Greg approved the upload at 7:01 AM.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Pour Decisions account delete is live, with a fix that also helps Libations",
       "lead": "Dec 14",
+      "title": "Pour Decisions account delete is live, with a fix that also helps Libations",
       "meta": "Greg approved the server change. Delete now offers \"Delete my Pour Decisions data\" or \"Delete my login and Libations account too\". A new storage rule also lets people delete their own drink photos, which Libations' own photo cleanup needed.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Libations database permissions tightened on production",
       "lead": "Dec 13",
+      "title": "Libations database permissions tightened on production",
       "meta": "Greg approved. Signed-in users can no longer empty a table, and signed-out visitors have nothing. The apps work as before.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Greg and Rachael's Libations drinks with a place now show in Pour Decisions",
       "lead": "Dec 13",
+      "title": "Greg and Rachael's Libations drinks with a place now show in Pour Decisions",
       "meta": "Greg said \"Looks good\". Added in one step and fully undoable. Nothing in Libations changed.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Share a place to Pour Decisions in one tap, and share cards on the website are live",
       "lead": "Dec 13",
+      "title": "Share a place to Pour Decisions in one tap, and share cards on the website are live",
       "meta": "Greg approved the website update. He chose no new domain, and the link preview reads \"<Place> · via Pour Decisions\".",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Pour Decisions got favorites, private notes, filters and Directions",
       "lead": "Dec 13",
+      "title": "Pour Decisions got favorites, private notes, filters and Directions",
       "meta": "Merged after Greg's OK.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Greg set Libations to be smart but not a dictator",
       "lead": "Dec 13",
+      "title": "Greg set Libations to be smart but not a dictator",
       "meta": "If a person enters their own ingredients, the app never overrides them. It may offer its recipe. Name-only adds still get the full AI recipe.",
       "status": "Done",
       "tone": "success"
     },
     {
-      "title": "Greg set the Libations yardstick",
       "lead": "Dec 12",
+      "title": "Greg set the Libations yardstick",
       "meta": "Simple to use, accurate every time, and surprising in what it can do.",
       "status": "Done",
       "tone": "success"
