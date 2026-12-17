@@ -1,11 +1,11 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Wed Dec 16, 2026, 8:25 AM ET",
+  "asOf": "Thu Dec 17, 2026, 8:25 AM ET",
   "waitingOnYou": {
     "greg": [
       {
-        "title": "Decide whether recipe steps need an extra check",
-        "meta": "The new AI process only checks that a recipe has steps, not that the steps fit the drink. Asked this morning. The suggestion is no extra check for now, and to look again only if real testing shows steps that don't fit.",
+        "title": "OK the Pour Decisions App Store launch plan",
+        "meta": "Fixes account deletion and adds Sign in with Apple, plus a Settings switch for syncing with Libations. The plan came this morning with suggested defaults. Nothing is built or changed until you give the OK.",
         "status": "Waiting",
         "tone": "warning"
       },
@@ -84,8 +84,8 @@
   },
   "needsDecision": [
     {
-      "title": "Decide whether recipe steps need an extra check",
-      "meta": "The new AI process only checks that a recipe has steps, not that the steps fit the drink. Asked this morning. The suggestion is no extra check for now, and to look again only if real testing shows steps that don't fit.",
+      "title": "OK the Pour Decisions App Store launch plan",
+      "meta": "Fixes account deletion and adds Sign in with Apple, plus a Settings switch for syncing with Libations. The plan came this morning with suggested defaults. Nothing is built or changed until you give the OK.",
       "status": "Waiting",
       "tone": "warning"
     },
@@ -123,7 +123,7 @@
   "inProgress": [
     {
       "title": "From-scratch AI for every way a drink is added (both phones)",
-      "meta": "Greg approved on Dec 16 a side copy, switched off, not for live users. A first version is built on both phones. It has not had the independent review yet. Tasting style and notes are not hooked up on iPhone yet, and the syrup recipe is not saved on iPhone yet. Not released.",
+      "meta": "Greg approved on Dec 16 a side copy, switched off, not for live users. Independent review has passed the follow-up work on both phones, including bottles-only admin Batch Scan. This morning's live AI test passed 5 of 6 checks, but 3 drinks on a 6-drink menu came back with recipe problems. At 8:09 AM Greg chose Sonnet for custom cocktail recipes and a prompt built on cocktail philosophy and norms, not hard rules. The Builder is making that change now and will retest. Not released.",
       "status": "In progress"
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "title": "Pour Decisions test builds (iPhone)",
-      "meta": "Build 16 went to the Rainy Day internal testers on TestFlight on Dec 15. It has the one selected Show filter, and Visits shows the same four choices: All, Favorites only, Been there, and Want to go. Not in the App Store.",
+      "meta": "Build 16 went to the Rainy Day internal testers on TestFlight on Dec 15. Greg wants to release Pour Decisions to the App Store. A readiness check found two blockers, account deletion and Sign in with Apple, and Greg asked for a launch plan that also adds a Libations sync switch in Settings. The plan is ready and waits for his OK. Not in the App Store.",
       "status": "Ready to try"
     },
     {
@@ -184,8 +184,8 @@
     },
     {
       "title": "Menus with several drinks should start with none selected",
-      "meta": "Greg noted on Dec 16 that the selection still starts with every drink selected. He wants none selected, with Select all. Kept as a side item beside the AI work.",
-      "status": "Side item"
+      "meta": "Greg approved on Dec 17 starting with none selected, with Select all. Built on iPhone on the switched-off copy, and review passed. Android has no multi-drink picker for users yet, so nothing changed there. Not released.",
+      "status": "Built on iPhone"
     }
   ],
   "onHold": [
@@ -238,6 +238,55 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "lead": "Dec 17",
+      "title": "Greg chose Sonnet for custom cocktail recipes, with cocktail philosophy and norms instead of hard rules",
+      "meta": "The live AI test had added lemon juice to drinks that already had citrus. The Builder is changing the recipe step on the switched-off copy and will retest the 6-drink menu.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Greg approved multi-drink lists starting with none selected, with Select all",
+      "meta": "Built on iPhone on the switched-off copy, and review passed. Android has no multi-drink picker for users yet.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Greg asked for a Pour Decisions App Store launch plan",
+      "meta": "It covers the account deletion fix, Sign in with Apple, and a Libations sync switch in Settings. The plan is ready and waits for his OK.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 16",
+      "title": "Greg made admin Batch Scan bottles-only on both phones",
+      "meta": "Batch Scan stays an admin-only tool for the master list. Cocktails are removed from it; bar cocktail menus go through Menu Scan into the user's own Library. Built on the switched-off copy, and review passed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 16",
+      "title": "Greg set how a beer's style shows when it is blank or just says \"Beer\"",
+      "meta": "Replace it with a tasting style whenever the AI knows the beer, even if the style isn't on the app's fixed list. Android's Style row now matches iPhone, including styles off the list.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 16",
+      "title": "Greg said no extra check for now on whether recipe steps fit the drink",
+      "meta": "Instead, build the first recipe step so it works correctly, more AI-driven and less template-driven.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 16",
+      "title": "Greg set what the AI may add to balance a recipe",
+      "meta": "Only fresh lemon or lime juice, simple syrup, egg white, and honey syrup when it is truly better. He kept the app's own recipe check, said no extra check on tasting notes for now, and agreed tasting style and notes stay off the card and are written after Save.",
+      "status": "Done",
+      "tone": "success"
+    },
     {
       "lead": "Dec 16",
       "title": "Greg said no extra check for now on whether a recipe line is really the menu ingredient",
