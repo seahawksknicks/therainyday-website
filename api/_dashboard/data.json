@@ -1,11 +1,11 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Thu Dec 17, 2026, 8:25 AM ET",
+  "asOf": "Fri Dec 18, 2026, 8:35 AM ET",
   "waitingOnYou": {
     "greg": [
       {
-        "title": "OK the Pour Decisions App Store launch plan",
-        "meta": "Fixes account deletion and adds Sign in with Apple, plus a Settings switch for syncing with Libations. The plan came this morning with suggested defaults. Nothing is built or changed until you give the OK.",
+        "title": "Finish the Apple and Supabase setup for Pour Decisions, then give your typed OK",
+        "meta": "The App Store launch build (account deletion fix, Sign in with Apple, and the Libations sync switch) passed review on Dec 17. The three setup steps were sent to you that afternoon. Nothing is merged, uploaded, or changed on the live database until your typed OK.",
         "status": "Waiting",
         "tone": "warning"
       },
@@ -84,8 +84,8 @@
   },
   "needsDecision": [
     {
-      "title": "OK the Pour Decisions App Store launch plan",
-      "meta": "Fixes account deletion and adds Sign in with Apple, plus a Settings switch for syncing with Libations. The plan came this morning with suggested defaults. Nothing is built or changed until you give the OK.",
+      "title": "Finish the Apple and Supabase setup for Pour Decisions, then give your typed OK",
+      "meta": "The App Store launch build (account deletion fix, Sign in with Apple, and the Libations sync switch) passed review on Dec 17. The three setup steps were sent to you that afternoon. Nothing is merged, uploaded, or changed on the live database until your typed OK.",
       "status": "Waiting",
       "tone": "warning"
     },
@@ -123,7 +123,7 @@
   "inProgress": [
     {
       "title": "From-scratch AI for every way a drink is added (both phones)",
-      "meta": "Greg approved on Dec 16 a side copy, switched off, not for live users. Independent review has passed the follow-up work on both phones, including bottles-only admin Batch Scan. This morning's live AI test passed 5 of 6 checks, but 3 drinks on a 6-drink menu came back with recipe problems. At 8:09 AM Greg chose Sonnet for custom cocktail recipes and a prompt built on cocktail philosophy and norms, not hard rules. The Builder is making that change now and will retest. Not released.",
+      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 build 4, with the new AI turned on, went to internal TestFlight for Greg and Rachael on Dec 18. Not released.",
       "status": "In progress"
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "title": "Pour Decisions test builds (iPhone)",
-      "meta": "Build 16 went to the Rainy Day internal testers on TestFlight on Dec 15. Greg wants to release Pour Decisions to the App Store. A readiness check found two blockers, account deletion and Sign in with Apple, and Greg asked for a launch plan that also adds a Libations sync switch in Settings. The plan is ready and waits for his OK. Not in the App Store.",
+      "meta": "Build 16 went to the Rainy Day internal testers on TestFlight on Dec 15. Greg approved building the App Store launch changes on Dec 17, and that build passed review the same day. It waits on Greg's Apple and Supabase setup and his typed OK. Not merged, and not in the App Store.",
       "status": "Ready to try"
     },
     {
@@ -183,9 +183,9 @@
       "status": "Planning"
     },
     {
-      "title": "Menus with several drinks should start with none selected",
-      "meta": "Greg approved on Dec 17 starting with none selected, with Select all. Built on iPhone on the switched-off copy, and review passed. Android has no multi-drink picker for users yet, so nothing changed there. Not released.",
-      "status": "Built on iPhone"
+      "title": "Menus with several drinks: none selected at first, and saving straight to the Wish List",
+      "meta": "Greg approved on Dec 17 starting with none selected, with Select all. He then found that Add to Wish List opened the drink entry card and saved nothing, and later that a batch stopped when one drink failed. He approved fixes for both, plus faster batch saving, and they are in the internal TestFlight builds. On build 3, 5 of 6 drinks saved and After Hours did not. Greg said the red error needs to be resolved; Stefon suggested the app retry on its own and save the drink with the menu's ingredients if it still fails. Not released.",
+      "status": "In internal testing"
     }
   ],
   "onHold": [
@@ -239,6 +239,62 @@
   ],
   "doneThisWeek": [
     {
+      "lead": "Dec 18",
+      "title": "Libations 3.0.2 build 4 is in internal TestFlight for Greg and Rachael",
+      "meta": "Includes the recipe instruction changes Greg approved this morning. Internal testers only; nothing submitted to the App Store.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 18",
+      "title": "Greg approved adding a made-ahead recipe name sentence before the TestFlight upload",
+      "meta": "A made-ahead recipe's name must not add words its ingredient line leaves out. Built on both phones, and review passed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 18",
+      "title": "Greg approved aligning the AI's recipe instructions with the app's checks",
+      "meta": "The AI is told the app's name-matching rules, bare numbers are described the way the app accepts them, and the second try includes the first answer and why it failed. The app's checks stay unchanged. Built on both phones, and review passed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Greg approved faster, sturdier batch Wish List saving and bartender recipe norms",
+      "meta": "Up to 3 recipes fill at once, and the batch keeps going if one drink fails. Easily juiced produce is used as fresh juice with dry spices made into a syrup, and a bar liqueur is preferred when a menu word maps to one. In internal TestFlight build 3.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Greg approved fixing the multi-drink Wish List save and removing stray classic-recipe notes",
+      "meta": "Selected drinks save straight to the Wish List without opening the drink entry card. In internal TestFlight build 2.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Libations 3.0.2 internal TestFlight builds 1 to 3 went to Greg and Rachael",
+      "meta": "Greg typed his OK for each upload. Internal testers only; nothing submitted to the App Store.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Greg approved building the Pour Decisions App Store launch changes",
+      "meta": "Account deletion fix, Sign in with Apple, and a Libations sync switch that starts on. Built, and review passed. Not merged.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 17",
+      "title": "Greg simplified the recipe check and set cocktail and sweetener norms",
+      "meta": "The check keeps only 3 structural checks. Spritz is one of 7 cocktail families, and store-bought sweeteners need no homemade recipe, while honey syrup is homemade.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
       "lead": "Dec 17",
       "title": "Greg chose Sonnet for custom cocktail recipes, with cocktail philosophy and norms instead of hard rules",
       "meta": "The live AI test had added lemon juice to drinks that already had citrus. The Builder is changing the recipe step on the switched-off copy and will retest the 6-drink menu.",
@@ -255,7 +311,7 @@
     {
       "lead": "Dec 17",
       "title": "Greg asked for a Pour Decisions App Store launch plan",
-      "meta": "It covers the account deletion fix, Sign in with Apple, and a Libations sync switch in Settings. The plan is ready and waits for his OK.",
+      "meta": "It covers the account deletion fix, Sign in with Apple, and a Libations sync switch in Settings. Greg approved building it that afternoon.",
       "status": "Done",
       "tone": "success"
     },
