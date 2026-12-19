@@ -55,7 +55,7 @@
   ],
   "functions": {
     "api/dashboard.js": {
-      "includeFiles": "api/_dashboard/data.json"
+      "includeFiles": "api/_dashboard/{data.json,structure.js}"
     }
   }
 }
