@@ -1,8 +1,14 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Fri Dec 18, 2026, 8:35 AM ET",
+  "asOf": "Mon Dec 21, 2026, 2:34 AM ET",
   "waitingOnYou": {
     "greg": [
+      {
+        "title": "OK to deploy the recipe checker update for blocked websites, then upload Build 10",
+        "meta": "Greg chose the built-in browser on Dec 20: when a website blocks our server, the user sees the page inside Libations and taps Import This Page, with Paste Recipe as a backup. It is built for sharing and in-app links, and review signed off Sunday night. Nothing is deployed or uploaded yet. Waiting on Greg's OK to deploy the update, run the live Simulator tests on Wine Enthusiast, Liquor.com and the two menu photos, and upload Build 10 once those pass and review signs off the final build.",
+        "status": "Waiting",
+        "tone": "warning"
+      },
       {
         "title": "Finish the Apple and Supabase setup for Pour Decisions, then give your typed OK",
         "meta": "The App Store launch build (account deletion fix, Sign in with Apple, and the Libations sync switch) passed review on Dec 17. The three setup steps were sent to you that afternoon. Nothing is merged, uploaded, or changed on the live database until your typed OK.",
@@ -84,6 +90,12 @@
   },
   "needsDecision": [
     {
+      "title": "OK to deploy the recipe checker update for blocked websites, then upload Build 10",
+      "meta": "Greg chose the built-in browser on Dec 20: when a website blocks our server, the user sees the page inside Libations and taps Import This Page, with Paste Recipe as a backup. It is built for sharing and in-app links, and review signed off Sunday night. Nothing is deployed or uploaded yet. Waiting on Greg's OK to deploy the update, run the live Simulator tests on Wine Enthusiast, Liquor.com and the two menu photos, and upload Build 10 once those pass and review signs off the final build.",
+      "status": "Waiting",
+      "tone": "warning"
+    },
+    {
       "title": "Finish the Apple and Supabase setup for Pour Decisions, then give your typed OK",
       "meta": "The App Store launch build (account deletion fix, Sign in with Apple, and the Libations sync switch) passed review on Dec 17. The three setup steps were sent to you that afternoon. Nothing is merged, uploaded, or changed on the live database until your typed OK.",
       "status": "Waiting",
@@ -122,8 +134,14 @@
   ],
   "inProgress": [
     {
+      "title": "Share a Link rebuilt from the ground up, including websites that block our server",
+      "meta": "Greg rejected a quick fix on Dec 19 and chose one shared way to read and save a shared recipe link. He also ruled out saving only the link. On Build 9, a bare link shared from DuckDuckGo or Messages still fails on sites like Wine Enthusiast. The built-in browser fix is built and review signed off; it waits on Greg's OK before deploy and Build 10. Not released.",
+      "status": "Waiting on Greg",
+      "tone": "warning"
+    },
+    {
       "title": "From-scratch AI for every way a drink is added (both phones)",
-      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 build 4, with the new AI turned on, went to internal TestFlight for Greg and Rachael on Dec 18. Not released.",
+      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 builds 5 through 9, with the new AI turned on, went to internal TestFlight for Greg and Rachael from Dec 18 to Dec 20. Not released.",
       "status": "In progress"
     },
     {
@@ -184,7 +202,7 @@
     },
     {
       "title": "Menus with several drinks: none selected at first, and saving straight to the Wish List",
-      "meta": "Greg approved on Dec 17 starting with none selected, with Select all. He then found that Add to Wish List opened the drink entry card and saved nothing, and later that a batch stopped when one drink failed. He approved fixes for both, plus faster batch saving, and they are in the internal TestFlight builds. On build 3, 5 of 6 drinks saved and After Hours did not. Greg said the red error needs to be resolved; Stefon suggested the app retry on its own and save the drink with the menu's ingredients if it still fails. Not released.",
+      "meta": "Greg approved on Dec 17 starting with none selected, with Select all. He then found that Add to Wish List opened the drink entry card and saved nothing, and later that a batch stopped when one drink failed. He approved fixes for both, plus faster batch saving, and they are in the internal TestFlight builds. On build 3, 5 of 6 drinks saved and After Hours did not. Greg said on Dec 18 that the app must fix a failed drink itself, because a user who sees the red error will assume it failed. No specific fix was chosen. Not released.",
       "status": "In internal testing"
     }
   ],
@@ -238,6 +256,103 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "lead": "Dec 20",
+      "title": "Review signed off the built-in browser and four recipe-checker fixes",
+      "meta": "Sunday night. Waiting on Greg's OK before anything is deployed or Build 10 is uploaded.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 20",
+      "title": "Greg chose a built-in browser so recipe links still import when a website blocks our server",
+      "meta": "The user sees the page inside Libations and taps Import This Page, with Paste Recipe as a backup. Hidden background capture was dropped.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 20",
+      "title": "Libations 3.0.2 Build 9 is in internal TestFlight for Greg and Rachael",
+      "meta": "Sunday afternoon, after the three baseline tests passed on the Simulator and review signed off. Internal testers only.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 20",
+      "title": "Greg said Libations must save recipes from every website, even when the site blocks our server",
+      "meta": "Users will not understand a website blocking the app, so getting the recipe over reliably is critical.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 20",
+      "title": "Greg said to finish Share a Link before the broader architecture review",
+      "meta": "He expects that broader work to belong to the next version, not 3.0.2.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "Libations 3.0.2 Builds 6, 7 and 8 went to internal TestFlight",
+      "meta": "Greg approved each upload. Internal testers only; nothing submitted to the App Store.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "Greg chose to rebuild Share a Link from the ground up",
+      "meta": "No quick fix and no more band-aids. One shared way to read a shared recipe link and save it, reviewed with Chat on GitHub.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "Greg ruled out \"save the link only\" when a shared recipe cannot be imported",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "Greg set his three baseline tests for handing him a TestFlight build",
+      "meta": "The Copper Still menu photo, the Seasonal Cocktails menu photo, and Share a Link on the Wine Enthusiast Céline Dijon recipe must all pass on the Mac Simulator first.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "Greg set Recommend's Use My Library to include every rated drink except the Wish List",
+      "meta": "Both phones. If that list is empty, show an empty message and never recommend drinks from outside the library.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "The dashboard gained a Structure tab showing how the team works",
+      "meta": "Greg said to put it live. It is for him.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 19",
+      "title": "Greg approved a read-only check of the Pour Decisions database before public launch",
+      "meta": "He also approved planning to lock unused map-sharing writes, and kept Libations sync on by default. The public launch stays on hold, and Libations stays the top priority.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 18",
+      "title": "Libations 3.0.2 Build 5 is in internal TestFlight for Greg and Rachael",
+      "meta": "Includes the fix that keeps a made-ahead syrup whose saved name starts with a lowercase letter. Internal testers only.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 18",
+      "title": "Greg approved Phase 1 of the independent Libations review and answered four follow-ups",
+      "meta": "Removing an added ingredient updates the instructions. A mocktail whose menu lists alcohol is flagged so the user can choose. The Builder may fix clear technical bugs inside an approved phase after review. Obsolete code may be retired later, after 3.0.2 is live.",
+      "status": "Done",
+      "tone": "success"
+    },
     {
       "lead": "Dec 18",
       "title": "Libations 3.0.2 build 4 is in internal TestFlight for Greg and Rachael",
