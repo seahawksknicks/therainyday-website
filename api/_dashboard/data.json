@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Tue Dec 22, 2026, 8:25 AM ET",
+  "asOf": "Wed Dec 23, 2026, 8:30 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -123,12 +123,12 @@
   "inProgress": [
     {
       "title": "Share a Link rebuilt from the ground up, including websites that block our server",
-      "meta": "Greg chose one shared way to read and save a shared link, with the built-in browser when a website blocks our server. Build 15, with the single Add to Libations share card, the unified drink picker, and online menu links, is in internal TestFlight. This morning Greg found that sharing a page about one bottle, such as a scotch, still fails, and he approved a fix. Builder is working on that fix, which also covers brewery and winery pages that list several drinks, and is testing every drink category. Nothing from this fix is deployed or uploaded yet.",
+      "meta": "Greg chose one shared way to read and save a shared link, with the built-in browser when a website blocks our server. Build 16, with the AI-first website import and Select All as a plain button, went to internal TestFlight Tuesday evening, and Greg and Rachael tested it. Greg then sent feedback, including bottle cards, instruction steps, a Saving to Libations overlay, and shorter tasting notes, and asked the team to make the changes. Overnight fixes also cover mocktails saving as Mocktails and every picked drink getting a saved or pending result. Review passed the latest round this morning with small leftover issues. Greg's three baseline Simulator tests have not been run yet, and the newer server changes are not live. Nothing since Build 16 has been deployed or uploaded.",
       "status": "In progress"
     },
     {
       "title": "From-scratch AI for every way a drink is added (both phones)",
-      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 builds 5 through 15, with the new AI turned on, went to internal TestFlight for Greg and Rachael from Dec 18 to Dec 21. Not released.",
+      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 builds 5 through 16, with the new AI turned on, went to internal TestFlight for Greg and Rachael from Dec 18 to Dec 22. Not released.",
       "status": "In progress"
     },
     {
@@ -244,9 +244,83 @@
   ],
   "doneThisWeek": [
     {
+      "lead": "Dec 23",
+      "title": "Review passed the latest round of Build 16 feedback fixes",
+      "meta": "Wednesday morning, with small leftover issues. Greg's three baseline Simulator tests have not been run yet, and the newer server changes are not live.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Greg said a shared drink whose category can't be worked out defaults to Cocktail",
+      "meta": "Unless it is a mocktail. It is not saved as a bottle or left unsaved. He accepted that an unidentified mocktail could land as a cocktail.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Mocktails was added to the Libations database after Greg's OK",
+      "meta": "It was the only category the app lets you pick that was missing from the database. Saved drinks were not changed.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Greg said every selectable category in Libations should have a matching category in the database",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Greg finished testing Build 16 and asked the team to start making the changes",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Greg and Rachael tested Build 16, and Greg sent feedback",
+      "meta": "Bottle cards should hide Recipe and Servings and name the bottle specifically, such as Scotch. Instructions should be real steps. The built-in browser should show a gray Saving to Libations overlay while it reads. Tasting notes should be about half as long.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Libations 3.0.2 Build 16 went to internal TestFlight",
+      "meta": "Tuesday evening, after Greg's typed OK to deploy the server import and upload. It includes the AI-first website import and Select All as a plain button. Internal testers only.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Greg asked that Select All in the shared drink picker be a plain button",
+      "meta": "Not a checkbox. It reads Select All or Deselect All.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Greg approved sending the AI-first website import to Reviewer",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Greg chose one AI self-check that removes a drink listed twice",
+      "meta": "Then retest the brewery page.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 22",
+      "title": "Greg reaffirmed that the AI decides what a shared page's drinks are",
+      "meta": "Give the AI all the page information, with only light second checks, and do not build templates for each kind of page.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
       "lead": "Dec 22",
       "title": "Greg approved fixing website shares of single bottle pages",
-      "meta": "On Build 15, sharing a scotch from a liquor store page failed. The fix also covers brewery and winery pages that list several drinks, and Greg asked that every drink category work without him sending examples. Branch work only; deploying or uploading still needs his OK.",
+      "meta": "On Build 15, sharing a scotch from a liquor store page failed. The fix also covers brewery and winery pages that list several drinks, and Greg asked that every drink category work without him sending examples. The fix went into Build 16 on internal TestFlight.",
       "status": "Done",
       "tone": "success"
     },
