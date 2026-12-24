@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Wed Dec 23, 2026, 8:30 AM ET",
+  "asOf": "Thu Dec 24, 2026, 8:30 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -123,12 +123,12 @@
   "inProgress": [
     {
       "title": "Share a Link rebuilt from the ground up, including websites that block our server",
-      "meta": "Greg chose one shared way to read and save a shared link, with the built-in browser when a website blocks our server. Build 16, with the AI-first website import and Select All as a plain button, went to internal TestFlight Tuesday evening, and Greg and Rachael tested it. Greg then sent feedback, including bottle cards, instruction steps, a Saving to Libations overlay, and shorter tasting notes, and asked the team to make the changes. Overnight fixes also cover mocktails saving as Mocktails and every picked drink getting a saved or pending result. Review passed the latest round this morning with small leftover issues. Greg's three baseline Simulator tests have not been run yet, and the newer server changes are not live. Nothing since Build 16 has been deployed or uploaded.",
-      "status": "In progress"
+      "meta": "Greg chose one shared way to read and save a shared link, with the built-in browser when a website blocks our server. After Greg and Rachael tested Build 16, the team worked through his feedback and a run of menu-share failures. Greg narrowed the category rule on Dec 23: if Libations can't identify a shared drink and it has ingredients, it saves as a cocktail; if it has no ingredients, the app asks the user for the category. On Dec 23 at night Greg said to start the build and upload to TestFlight when ready, and he approved the server deploy. The server update went live early Thursday. Build 17, with the menu-recipe fixes, a longer wait for large menus, and a fix so decimal amounts like 0.75 oz stay intact, went to internal TestFlight at 3:14 AM ET Thursday after review passed. Ready for Greg and Rachael to try. Not released.",
+      "status": "In internal testing"
     },
     {
       "title": "From-scratch AI for every way a drink is added (both phones)",
-      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 builds 5 through 16, with the new AI turned on, went to internal TestFlight for Greg and Rachael from Dec 18 to Dec 22. Not released.",
+      "meta": "Greg approved on Dec 16 a side copy, switched off for live users. Since then the recipe writing moved to Sonnet with cocktail norms, the recipe check was simplified, and the AI's recipe instructions were aligned with the app's checks. Libations 3.0.2 builds 5 through 17, with the new AI turned on, went to internal TestFlight for Greg and Rachael from Dec 18 to Dec 24. Not released.",
       "status": "In progress"
     },
     {
@@ -243,6 +243,55 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "lead": "Dec 24",
+      "title": "Libations 3.0.2 Build 17 went to internal TestFlight",
+      "meta": "Thursday at 3:14 AM ET, after Greg said to upload to TestFlight when ready and review passed the last two fixes. Internal testers only.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 24",
+      "title": "Review passed the fixes for slow large menus and lost decimal amounts",
+      "meta": "Early Thursday, with small leftover issues. A large menu opened in the built-in browser no longer gives up too soon, and amounts like 0.75 oz no longer lose the 0.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 24",
+      "title": "The shared-link server update went live after Greg's approval",
+      "meta": "Early Thursday. Three of Greg's Simulator tests passed right after; the Employees Only menu in the built-in browser failed until the two fixes above.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Greg approved the server deploy for the new shared-link build",
+      "meta": "Wednesday night.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Greg said to start the build and upload to TestFlight when ready",
+      "meta": "Wednesday night, after he and Chat agreed on a plan with one recipe writer on the server.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Greg asked the team to step back and diagnose the repeated menu-share failures with Chat",
+      "meta": "Wednesday evening, instead of another fix round. The diagnosis and plan were reviewed with Chat on GitHub.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 23",
+      "title": "Greg narrowed the category rule for shared drinks",
+      "meta": "If Libations can't identify a drink and it has ingredients, save it as a cocktail. If it can't identify it and there are no ingredients, ask the user for the category. This replaced that morning's broader default.",
+      "status": "Done",
+      "tone": "success"
+    },
     {
       "lead": "Dec 23",
       "title": "Review passed the latest round of Build 16 feedback fixes",
