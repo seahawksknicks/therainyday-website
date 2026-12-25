@@ -1,6 +1,6 @@
 {
   "title": "Rainy Day Product Board",
-  "asOf": "Thu Dec 24, 2026, 8:30 AM ET",
+  "asOf": "Fri Dec 25, 2026, 8:28 AM ET",
   "waitingOnYou": {
     "greg": [
       {
@@ -123,7 +123,7 @@
   "inProgress": [
     {
       "title": "Share a Link rebuilt from the ground up, including websites that block our server",
-      "meta": "Greg chose one shared way to read and save a shared link, with the built-in browser when a website blocks our server. After Greg and Rachael tested Build 16, the team worked through his feedback and a run of menu-share failures. Greg narrowed the category rule on Dec 23: if Libations can't identify a shared drink and it has ingredients, it saves as a cocktail; if it has no ingredients, the app asks the user for the category. On Dec 23 at night Greg said to start the build and upload to TestFlight when ready, and he approved the server deploy. The server update went live early Thursday. Build 17, with the menu-recipe fixes, a longer wait for large menus, and a fix so decimal amounts like 0.75 oz stay intact, went to internal TestFlight at 3:14 AM ET Thursday after review passed. Ready for Greg and Rachael to try. Not released.",
+      "meta": "Greg chose one shared way to read and save a shared link, with the built-in browser when a website blocks our server. After Greg and Rachael tested Build 16, the team worked through his feedback and a run of menu-share failures. Greg narrowed the category rule on Dec 23: if Libations can't identify a shared drink and it has ingredients, it saves as a cocktail; if it has no ingredients, the app asks the user for the category. On Dec 23 at night Greg said to start the build and upload to TestFlight when ready, and he approved the server deploy. The server update went live early Thursday. Build 17, with the menu-recipe fixes, a longer wait for large menus, and a fix so decimal amounts like 0.75 oz stay intact, went to internal TestFlight at 3:14 AM ET Thursday after review passed. Ready for Greg and Rachael to try. Not released. On Thursday at 11:28 AM ET Greg said he had not tested the latest build yet.",
       "status": "In internal testing"
     },
     {
@@ -243,6 +243,20 @@
     }
   ],
   "doneThisWeek": [
+    {
+      "lead": "Dec 24",
+      "title": "Greg asked for research on apps that reliably import recipes from websites",
+      "meta": "Thursday at 11:28 AM ET. He named ReciMe and wants Libations to reach that same reliability. The findings were sent to him that morning.",
+      "status": "Done",
+      "tone": "success"
+    },
+    {
+      "lead": "Dec 24",
+      "title": "Greg said he still needs to test the latest Libations build",
+      "meta": "Thursday at 11:28 AM ET. Build 17 is still in internal TestFlight, ready for Greg and Rachael to try.",
+      "status": "Done",
+      "tone": "success"
+    },
     {
       "lead": "Dec 24",
       "title": "Libations 3.0.2 Build 17 went to internal TestFlight",
